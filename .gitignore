@@ -1,0 +1,9 @@
+.venv/
+venv/
+env/ 
+
+.env
+
+qdrant_storage/*
+uploads/*
+__pycache__/
